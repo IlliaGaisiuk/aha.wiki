@@ -4,7 +4,7 @@ Welcome to the aha wiki!
 
 `npm i`
 
-`npm gulp-cli -g`
+`npm i gulp-cli -g`
 
 `bower i`
 
